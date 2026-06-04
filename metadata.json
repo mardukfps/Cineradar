@@ -1,0 +1,6 @@
+{
+  "name": "Dorama Tracker",
+  "description": "Aplicativo para rastrear progresso de Doramas asiáticos, ver dicas personalizadas de IA com o Gemini, fazer download offline e sincronizar com o Trakt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
